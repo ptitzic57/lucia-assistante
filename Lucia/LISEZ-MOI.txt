@@ -1,0 +1,32 @@
+LUCIA – PREMIER PROTOTYPE
+
+Ce dossier contient une première maquette web installable (PWA) de Lucia.
+Elle n'est pas encore une application iOS native et n'est pas connectée à ChatGPT.
+
+FONCTIONS DE CETTE VERSION
+- Interface mobile adaptée à l'iPhone.
+- Réponse vocale en français avec la synthèse vocale disponible sur l'appareil.
+- Reconnaissance vocale si le navigateur la prend en charge.
+- Préparation d'un SMS via l'application Messages.
+- Ouverture du téléphone avec un numéro via tel:.
+
+LIMITES IMPORTANTES
+- Pour l'envoi d'un SMS, iOS ouvre Messages : l'utilisateur doit vérifier et toucher Envoyer.
+- Pour un appel, iOS ouvre Téléphone : l'utilisateur doit confirmer l'appel.
+- Cette version ne lit pas les SMS, n'accède pas au carnet d'adresses et ne lance pas une écoute permanente.
+- L'activation par un mot personnalisé comme « Dis Lucia » lorsque l'iPhone est verrouillé n'est pas autorisée comme Siri par une PWA.
+- La reconnaissance vocale dans Safari iOS peut varier selon la version. Si elle n'est pas disponible, utilisez le micro de dictée du clavier iPhone.
+
+INSTALLATION / ESSAI
+1. Décompressez le ZIP sur votre PC.
+2. Pour l'ouvrir sur iPhone comme une application, le site doit être publié sur une adresse HTTPS.
+3. Ouvrez cette adresse dans Safari sur l'iPhone.
+4. Touchez Partager > Sur l'écran d'accueil > Ajouter.
+
+Pour les actions SMS, saisissez par exemple :
+SMS +33612345678 pour dire Bonjour, je rentre bientôt
+
+Pour appeler :
+Appelle le +33612345678
+
+Remplacez le numéro d'exemple par le numéro voulu. Ne saisissez pas de données sensibles dans une version de test.
