@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101329">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Lucia – Assistante personnelle</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="brand-mark">L</div>
+      <div><h1>LUCIA</h1><p>Votre assistante personnelle</p></div>
+      <span class="status" id="status">Prête</span>
+    </header>
+
+    <section class="orb-area" aria-label="Assistant vocal Lucia">
+      <div class="orb" id="orb"><div class="orb-core"></div></div>
+      <p class="hello" id="hello">Bonjour ! Je suis Lucia.</p>
+      <p class="hint">Touchez le micro pour me parler, ou écrivez-moi.</p>
+      <button class="mic" id="mic" aria-label="Parler à Lucia">🎙️</button>
+      <p class="small" id="voiceHelp">Vous pouvez aussi utiliser le champ de texte ci-dessous.</p>
+    </section>
+
+    <section class="conversation" aria-live="polite" id="conversation">
+      <div class="bubble lucia">Bonjour ! Je peux vous aider à préparer un SMS ou un appel. Que souhaitez-vous faire ?</div>
+    </section>
+
+    <form id="commandForm" class="composer">
+      <input id="command" type="text" autocomplete="off" placeholder="Dites ou écrivez une demande…" aria-label="Votre demande">
+      <button type="submit">Envoyer</button>
+    </form>
+
+    <section class="quick-actions">
+      <button data-command="Je veux envoyer un SMS">💬 <span>SMS</span></button>
+      <button data-command="Je veux appeler quelqu’un">📞 <span>Appeler</span></button>
+      <button data-command="Aide">✨ <span>Aide</span></button>
+    </section>
+
+    <footer>
+      Lucia prépare les actions : l’envoi du SMS et l’appel restent à confirmer dans les applications de l’iPhone.
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
